@@ -1,0 +1,119 @@
+html {
+  --bg: #f7f7f7;
+  --text: #000;
+  --primary: #FFF;
+  --shadow: #8c8c8c;
+  --shadow-hover: #4a4a4a;
+  --cards-shadow: #1b14647c;
+  --mob-nav-bg: #d8d8d8;
+  --white: #fff;
+  --black: #000;
+  --yellow: #FFDE00;
+  --blue: #1B1464;
+  --btn-yellow-hover: #ff8a00;
+  --btn-blue: #1B1464;
+  --btn-blue-hover: #6200EE;
+  --btn-landing-banner: #ffdd00;
+  --scroll-bg: #ffea65;
+  --scroll-pr: #1B1464;
+  --scrooll-h: #5213ff;
+  --gallery-stroke: #1B1464;
+  --header: #1B1464;
+  --nav-item: #1B1464;
+  --nav-hover: #6200EE;
+  --footer-txt: #1B1464;
+}
+
+html[theme='dark'] {
+  --bg: #131313;
+  --text: #ffffff;
+  --primary: #000000;
+  --shadow: #3f3e3e9f;
+  --shadow-hover: #3f3e3e9f;
+  --cards-shadow: #ffffff30;
+  --mob-nav-bg: #242424;
+  --white: #fff;
+  --black: #000;
+  --yellow: #FFDE00;
+  --blue: #1B1464;
+  --btn-yellow-hover: #ff8a00;
+  --btn-blue: #6200EE;
+  --btn-blue-hover: #1000bb;
+  --btn-landing-banner: #ffdd00;
+  --scroll-bg: #000;
+  --scroll-pr: #FFDD00;
+  --scrooll-h: #1B1464;
+  --gallery-stroke: #FFDD00;
+  --header: #131313;
+  --nav-item: #ffffff;
+  --nav-hover: #ffdd00;
+  --footer-txt: #ffffff;
+}
+
+* {
+  margin: 0;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: var(--scroll-bg);
+  -webkit-transition: all 0.2s;
+  transition: all 0.2s;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: var(--scroll-pr);
+  border-radius: 20px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrooll-h);
+}
+
+.back-to-top-container {
+  width: 4rem;
+  height: 4rem;
+  position: fixed;
+  z-index: 20;
+  right: 15px;
+  bottom: 15px;
+  -webkit-transition: all 0.3s;
+  transition: all 0.3s;
+}
+
+.back-to-top {
+  background: #FFF;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  height: 100%;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  border-radius: 1rem;
+}
+
+.back-to-top:hover {
+  background: #bfbfbf;
+}
+/*# sourceMappingURL=default.css.map */

@@ -1,0 +1,284 @@
+@import "./default.sass"
+.header
+    display: fixed
+    position: fixed
+    z-index: 10
+    left: 1
+    top: 1
+//! - - - - - - - - - - - - - - - - header top
+.header-top
+    display: fixed
+    position: fixed
+    z-index: 10
+    left: 1
+    top: 1
+    padding-top: 1vw
+    width: 100vw
+    transition: all 0.3s
+.header-top-logo-container
+    display: flex
+    justify-content: center
+    align-items: center
+.header-top-logo
+    height: 3vw
+.header-top-divider1
+    margin: 1vw auto 0rem auto
+    width: 15vw
+    border-radius: 100vw
+    border-color: var(--text)
+.header-top-seconpart-container
+    padding: 0vw 1vw
+    display: flex
+    justify-content: space-between
+    align-items: center
+// ! theme changer
+.header-top-theme-changer
+    width: 15vw
+    display: flex
+    justify-content: flex-start
+    align-items: center
+input[type=checkbox]
+    height: 0
+    width: 0
+    visibility: hidden
+label
+    cursor: pointer
+    text-indent: -9999px
+    width: 3vw
+    height: 1.5vw
+    background: grey
+    display: block
+    border-radius: 100px
+    position: relative
+label:after
+    content: ''
+    position: absolute
+    top: 0.05vw
+    left: 0.05vw
+    width: 1.4vw
+    height: 1.4vw
+    background: #fff
+    border-radius: 90%
+    transition: 0.3s
+input:checked + label
+    background: var(--yellow)
+input:checked + label:after
+    left: calc(100% - 0.1vw)
+    transform: translateX(-100%)
+label:active:after
+    width: 3vw
+.header-top-theme-changer-text
+    color: var(--white)
+    font-family: "ir"
+    font-size: 1vw
+    margin-left: 0.5vw
+    font-weight: bold
+//! navbar
+.header-top-navbar-container
+    margin: 1vw 0vw
+.header-top-navbar
+    list-style-type: none
+    margin: 0
+    padding: 0
+    display: flex
+    justify-content: center
+    align-items: center
+.header-top-navbar-items
+    float: left
+.header-top-navbar-items a
+    display: block
+    padding: 0vw 0.5vw
+    margin: 0.5vw
+    font-size: 1vw
+    font-family: "ir-B"
+    color: var(--nav-item)
+    text-decoration: none
+    transition: all 0.3s ease-in-out
+.header-top-navbar-items a:hover
+    margin: 0vw
+    font-size: 1.2vw
+    font-family: "ir-b"
+    color: var(--nav-hover)
+    padding: 0vw 1vw
+    transition: all 0.3s ease-in-out
+.header-top-navbar-items a:active
+    color: var(--btn-blue)
+//!place holder
+.header-top-right-placeholder
+    height: 1px
+    width: 15vw
+.header-top-divider2
+    border-radius: 10px
+    margin: 1vw auto 0rem auto
+    width: 40vw
+    border-color: var(--text)
+//! - - - - - - - - - - - - - - - - header default
+.sidebar
+.sidebar.open
+    transform: translateX(0)
+.header-default
+    display: fixed
+    position: fixed
+    z-index: 10
+    left: 1
+    top: 1
+    position: fixed
+    transform: translateY(-10vw)
+    transition: all 0.3s
+    width: 100vw
+    height: 3vw
+    background: var(--header)
+    display: flex
+    align-items: center
+    justify-content: space-between
+.header-default *
+    opacity: 100%
+.header-default-heder-logo-themechanger-container
+    display: flex
+    align-items: center
+// ! logo
+.header-default-logo
+    height: 2vw
+    margin: 0vw 2vw
+// ! nav
+.header-default-navbar-container
+    width: 30vw
+    display: flex
+    justify-content: center
+    align-items: center
+.header-default-navbar
+    list-style-type: none
+    margin: 0
+    padding: 0
+    display: flex
+    justify-content: flex-end
+    align-items: center
+.header-default-navbar-items
+    float: left
+.header-default-navbar-items a
+    display: block
+    padding: 0vw 0.5vw
+    font-size: 1vw
+    font-family: "ir-b"
+    color: var(--white)
+    text-decoration: none
+    transition: all 0.3s ease-in-out
+.header-default-navbar-items a:hover
+    margin: 0vw
+    font-size: 1.2vw
+    font-family: "ir-b"
+    color: var(--yellow)
+    padding: 0vw 1vw
+    transition: all 0.2s ease-in-out
+.header-default-navbar-items a:active
+    color: var(--btn-blue)
+//! - - - - - - - - - - - - - - - - header top
+.mobile-header *
+.mobile-header
+    width: 100vw
+.mobile-header-closed
+    // background: #000
+    // padding: 0.8rem 1rem
+    // padding: 0.1vw 1vw
+    display: flex
+    height: 3.5rem
+    padding: 0 2vw
+    justify-content: space-between
+    align-items: center
+    position: absolute
+    width: 96%
+    z-index: 1
+.mobile-header-closed-logo-container
+    position: absolute
+    top: 0
+    display: flex
+    justify-content: center
+    width: 100vw
+    align-items: center
+    height: 3.5rem
+    // background: #000000
+    background: var(--header)
+.mobile-header-closed-logo
+    height: 30px
+    // top: 13px
+    // right: auto
+    // position: absolute
+.mobile-header-closed-sandwich
+    height: 30px
+    // width: 30px
+    // transition: all 2s ease-in
+// ! open
+.header-mobile-open
+    background: var(--bg)
+    position: absolute
+    z-index: -1
+    width: 100vw
+    padding: 1vw
+    transform: translateY(-153vh)
+    border-top: 1px solid #b3b0b088
+    transition: all 0.4s ease-out
+#mobile-open-place-holder
+    height: 2vh
+    background: var(--bg)
+    width: 105vw
+    margin-left: -2vw
+    transition: all 1s ease-out
+.header-mobile-navbar
+    padding: 0
+.header-mobile-navbar-items
+    color: var(--text)
+    text-style: none
+    display: flex
+    justify-content: center
+    margin: 5px auto
+    width: 80vw
+    border-top: 1px solid #595959
+.header-mobile-navbar-items a
+    display: block
+    padding: 3vw 0.5vw
+    font-size: 2vh
+    font-family: "ir-l"
+    color: var(--text)
+    text-decoration: none
+.mobile-header-theme-changer-container
+    display: flex
+    justify-content: space-between
+    width: 120px
+.mobile-header-theme-changer-text
+    color: #FFF
+    margin: 0
+.mobile-header-theme-changer-lable
+.mobile-header-light-dark-mode-toggler
+// ? ----------------------------------------------------------------------------------------------------------------------------------
+@media (min-width: 769px)
+    .mobile-header
+        display: none
+    main
+        // margin-top: 0px
+@media (max-width: 768.0000001px)
+    main
+        margin-top: 3.5rem
+        // display: none
+    .header-top , .header-default
+        display: none
+    main
+        // margin-top: 60px
+    label
+        margin: 0
+        width: 40px
+        height: 20px
+    label:after
+        margin: 0
+        top: 1.5px
+        left: 1.5px
+        width: 17px
+        height: 17px
+@media only screen and (max-width: 1400px)
+    label
+        width: 40px
+        height: 20px
+    label:after
+        top: 1.5px
+        left: 1.5px
+        width: 17px
+        height: 17px

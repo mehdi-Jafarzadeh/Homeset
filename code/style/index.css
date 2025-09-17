@@ -1,0 +1,20 @@
+@font-face {
+    font-family: 'ir';
+    src: url(../../files/fonts/MyFont.woff2);
+  }
+   @font-face {
+    font-family: 'ir-l';
+    src: url(../../files/fonts/MyFont_light.woff2);
+  }
+  @font-face {
+    font-family: 'ir-m';
+    src: url(../../files/fonts/MyFont-med.woff2);
+  }
+  @font-face {
+    font-family: 'ir-b';
+    src: url(../../files/fonts/MyFont-bold.woff2);
+  } 
+
+*{
+  font-family: 'ir';
+}
